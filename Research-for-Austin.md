@@ -9,6 +9,8 @@
 * no new tabs
 * incorporate email into the dash
 * show cumulative gpa
+* consolidate news to 1 singular feed
+* help menu
 
 ## Define hierarchy of needs/wants
 
