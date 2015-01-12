@@ -5,6 +5,10 @@
 * not visually appealing, poor visual design
 * too much clicking
 * class schedule
+* calendar of events
+* no new tabs
+* incorporate email into the dash
+* show cumulative gpa
 
 ## Define hierarchy of needs/wants
 
@@ -17,5 +21,5 @@
 
 * Registration ===> simplicity. no dropdowns
 * Canvas ==> Mail is terrible
-* Account ==> 
+* Account ==> Amount owed to school more visible
 * Schedule ==> week at a glance schedule
