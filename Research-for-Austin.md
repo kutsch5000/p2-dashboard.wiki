@@ -12,6 +12,7 @@
 3. Grades
 4. class Schedule
 5. events/athletic calendar
+6. twitter news feed
 
 ## what features solve their problems?
 
