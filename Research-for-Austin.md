@@ -1,15 +1,11 @@
 ## what are their problems?
 
-* too many logins
-* no true portal
 * not visually appealing, poor visual design
 * too much clicking
 * class schedule
 * calendar of events
-* no new tabs
 * incorporate email into the dash
 * show cumulative gpa
-* consolidate news to 1 singular feed
 * help menu
 
 ## Define hierarchy of needs/wants
