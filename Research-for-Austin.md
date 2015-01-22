@@ -4,20 +4,17 @@
 * too much clicking
 * class schedule
 * calendar of events
-* incorporate email into the dash
 * show cumulative gpa
-* help menu
 
 ## Define hierarchy of needs/wants
 
-1. Registration
-2. Canvas
-3. Account Access
-4. Schedule
+2. Canvas/when assignments are due
+3. Grades
+4. class Schedule
+5. events/athletic calendar
 
 ## what features solve their problems?
 
-* Registration ===> simplicity. no dropdowns
-* Canvas ==> Mail is terrible
-* Account ==> Amount owed to school more visible
+* Calendar==> one calendar showing both school and assignment dates
+* Show last quarters grades and the overall cumulative gpa in one table
 * Schedule ==> week at a glance schedule
